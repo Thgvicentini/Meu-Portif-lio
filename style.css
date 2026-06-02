@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: black;
+    min-height: 100vh;
+}
+
+/*Cabeçalho*/
+header {
+    text-align: center;
+    background: linear-gradient(130deg, black, #00bdffff);
+
+    color: white;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+header p {
+    font-size: 25px;
+    display: inline;
+
+    margin-right: 15px;
+    margin-top: 15px;
+}
+
+header nav p a {
+    text-decoration: none;
+    display: inline;
+
+    font-size: 20px;
+    color: white;
+
+    font-weight: bold;
+    margin-bottom: 15px;
+
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+header nav p a:hover {
+    color: darkgray;
+    text-decoration: underline;
+}
+
+/*Principal*/
+main {
+    gap: 100px;
+}
+
+/*Seções*/
+section {
+    text-align: center;
+    margin-top: 85px;
+    margin-bottom: 86px;
+    
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+
+    color: white;
+    border: 1px solid #ddd;
+
+    border: 10px auto;
+}
+
+section p {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    color: white;
+}
+
+section h3 {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+section h4 {
+    font-size: 21px;
+}
+
+section article p {
+    display: inline;
+}
+
+section article a {
+    text-decoration: none;
+    font-weight: bold;
+
+    color: white;
+}
+
+section article a:hover {
+    color: darkslategray;
+    text-decoration: underline;
+}
+
+/*Artigos*/
+
+article {
+    border: 1px solid #ddd;
+    color: white;
+
+    border-radius: 15px;
+}
+
+/*Rodapé*/
+footer {
+    text-align: center;
+    margin-top: 20px;
+
+    background: linear-gradient(130deg, black, #00bdffff);
+    color: white;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: darkgray;
+    text-decoration: underline;
+}

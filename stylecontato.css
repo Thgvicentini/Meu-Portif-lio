@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+header {
+    background: linear-gradient(130deg, black, #00bdff);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 50px;
+}
+
+nav p {
+    display: inline;
+    margin-right: 10px;
+    margin-bottom: 25px;
+}
+
+nav p a {
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s;
+}
+
+nav p a:hover {
+    color: darkgray;
+    text-decoration: underline;
+}
+
+header p a {
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s;
+}
+
+header p a:hover {
+    color: darkgray;
+    text-decoration: underline;  
+}
